@@ -8,10 +8,10 @@
 
 Runs locally on Windows, macOS (including Apple Silicon) and Linux, needs only Node.js, and keeps every image and label on your own machine.
 
-![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-4f8cff)
-![Node](https://img.shields.io/badge/Node.js-%E2%89%A5%2018-339933)
-![Dependencies](https://img.shields.io/badge/npm%20dependencies-0-8b5cf6)
-![Deployment](https://img.shields.io/badge/deployment-local%20%2F%20LAN-22b573)
+<img src="docs/badges/platforms.svg" alt="Platforms: Windows | macOS | Linux">
+<img src="docs/badges/node.svg" alt="Node.js ≥ 18">
+<img src="docs/badges/dependencies.svg" alt="npm dependencies: 0">
+<img src="docs/badges/deployment.svg" alt="Deployment: local / LAN">
 
 <img src="docs/screenshots/02-annotator-detection.jpg" alt="Annotation workspace with boxes, polygons and a pose skeleton" width="100%">
 
